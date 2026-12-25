@@ -42,7 +42,7 @@ const App = () => {
     <div id="main">
       {
         updatedList.map((ele, index) => {
-          <List key="location {index}" name={ele.name} />
+          return <List key={`location ${index}`} name={ele.name} />
         })
       }
     </div>
