@@ -40,11 +40,13 @@ const App = () => {
 
   return (
     <div id="main">
-      {
-        updatedList.map((ele, index) => {
-          return <List key={`location${index+1}`} name={ele.name} />
-        })
-      }
+      <ol>
+        {
+          updatedList.map((ele, index) => {
+            return <List key={`location${index + 1}`} name={ele.name} />
+          })
+        }
+      </ol>
     </div>
   )
 }
